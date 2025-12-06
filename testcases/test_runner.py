@@ -22,7 +22,7 @@ class TestRunner:
 
     # 不确定后续是否需要提取(暂时注释)
     # all = {}
-    @pytest.mark.flaky(runs=3, reruns_delay=3)  # 重试,runs表示重试的次数,reruns_delay表示重试的间隔时间; 一般推荐看失败的原因（更直观），注释掉这个(看个人习惯)
+    # @pytest.mark.flaky(runs=3, reruns_delay=3)  # 重试,runs表示重试的次数,reruns_delay表示重试的间隔时间; 一般推荐看失败的原因（更直观），注释掉这个(看个人习惯)
     @pytest.mark.parametrize("case", data)
     def test_case(self, case, driver_handler):  # 把测试夹具胶水函数当参数传入，在下方进行调用
         # all = self.all

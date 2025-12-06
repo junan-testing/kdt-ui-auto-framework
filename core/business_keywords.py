@@ -43,4 +43,4 @@ class BusinessKeywords(Keywords):
         self.locate("xpath", "//input[@placeholder='账号']").send_keys(login_data["username"])
         self.locate("xpath", "//input[@placeholder='密码']").send_keys(login_data["password"])
         self.locate("xpath", "//input[@placeholder='验证码']").send_keys(login_data["code"])
-        self.locate("xpath", "//button[.='登 录']").click()
+        self.locate("xpath", "//span[.='登 录']").click()

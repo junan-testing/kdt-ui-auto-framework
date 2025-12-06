@@ -10,7 +10,7 @@ import os
 
 # 测试用例文件配置
 BASE_FILE_PATH = os.path.dirname(os.path.dirname(__file__))  # 获取项目根目录地址
-FILE_PATH = BASE_FILE_PATH + "/data/测试用例-vms.xlsx"  # 设置绝对路径
+FILE_PATH = BASE_FILE_PATH + "/data/test_vms.xlsx"  # 设置绝对路径
 
 # driver相关配置项
 # 浏览器类型: chrome/edge
