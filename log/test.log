@@ -1,0 +1,8 @@
+2025-12-07 05:42:11 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
+2025-12-07 05:42:11 test_runner.py [函数:test_case] [line:35] INFO -- 用例ID:test_1 模块:test 场景:XX 标题:xxx
+2025-12-07 05:42:11 keywords_utils.py [函数:wrapper] [line:21] INFO -- 第1步: 登录 - 元素(None,None) - 数据({'username':'admin','password':'123456','code':'2'}) -索引(None)
+2025-12-07 05:42:14 keywords_utils.py [函数:wrapper] [line:21] INFO -- 第2步: 等待 - 元素(None,None) - 数据(5) -索引(None)
+2025-12-07 05:42:22 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
+2025-12-07 05:42:22 test_runner.py [函数:test_case] [line:35] INFO -- 用例ID:test_1 模块:test 场景:XX 标题:xxx
+2025-12-07 05:42:22 keywords_utils.py [函数:wrapper] [line:21] INFO -- 第1步: 登录 - 元素(None,None) - 数据({'username':'admin','password':'123456','code':'2'}) -索引(None)
+2025-12-07 05:42:25 keywords_utils.py [函数:wrapper] [line:21] INFO -- 第2步: 等待 - 元素(None,None) - 数据(5) -索引(None)

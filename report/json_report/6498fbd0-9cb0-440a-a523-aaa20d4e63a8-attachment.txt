@@ -1,0 +1,8 @@
+INFO     root:driver_utils.py:42 启动chrome浏览器成功
+INFO     root:test_runner.py:35 用例ID:test_1 模块:test 场景:XX 标题:xxx
+INFO     root:keywords_utils.py:21 第1步: 登录 - 元素(None,None) - 数据({'username':'admin','password':'123456','code':'2'}) -索引(None)
+INFO     root:keywords_utils.py:21 第2步: 等待 - 元素(None,None) - 数据(5) -索引(None)
+INFO     root:driver_utils.py:42 启动chrome浏览器成功
+INFO     root:test_runner.py:35 用例ID:test_1 模块:test 场景:XX 标题:xxx
+INFO     root:keywords_utils.py:21 第1步: 登录 - 元素(None,None) - 数据({'username':'admin','password':'123456','code':'2'}) -索引(None)
+INFO     root:keywords_utils.py:21 第2步: 等待 - 元素(None,None) - 数据(5) -索引(None)
