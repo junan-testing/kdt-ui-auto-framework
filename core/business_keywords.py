@@ -44,3 +44,14 @@ class BusinessKeywords(Keywords):
         self.locate("xpath", "//input[@placeholder='密码']").send_keys(login_data["password"])
         self.locate("xpath", "//input[@placeholder='验证码']").send_keys(login_data["code"])
         self.locate("xpath", "//span[.='登 录']").click()
+
+    @kw_step
+    def get_attribute(self, step):
+        """
+        获取元素属性值,常用语获取动态元素的某个属性值，以便于后续其他元素的定位（例如修改某项的名称时，子项的id属性是父项的某个属性的值）
+        step["data"]写成{'保存到全局变量all中的变量名(key)':'要提取的属性名'}的格式;
+        """
+        # 解析数据;在只有一组键值对的情况下，可以用下面这种方法(迭代器)提取第一个键值对的key和value
+        key, attribute_name = next(iter(eval(step["data"])))
+        attribute_value = self.find(step).get_attribute(attribute_name)  # 这里主要还是靠excel里面书写的数据进行元素定位，所以还是用find()
+        return key, attribute_value  # 返回键值对

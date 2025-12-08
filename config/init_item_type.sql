@@ -36,7 +36,7 @@ BEGIN
         SET @parent_id = LAST_INSERT_ID();
 
         -- 生成二级分类名称
-        SET @sub_type_name = CONCAT(@type_name, '-二级');
+        SET @sub_type_name = CONCAT('TEST-二级-', LPAD(@i, 3, '0'));
 
         -- 插入二级分类
         INSERT INTO wms_item_type (

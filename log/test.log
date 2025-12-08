@@ -1,4 +1,66 @@
-2025-12-07 06:16:36 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
-2025-12-07 06:16:36 test_runner.py [函数:test_case] [line:35] INFO -- 用例ID:test_1 模块:test 场景:XX 标题:xxx
-2025-12-07 06:16:36 keywords_utils.py [函数:wrapper] [line:21] INFO -- 第1步: 登录 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
-2025-12-07 06:16:39 keywords_utils.py [函数:wrapper] [line:21] INFO -- 第2步: 等待 - 元素(None,None) - 数据(5) -索引(None)
+2025-12-08 21:16:51 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
+2025-12-08 21:16:51 test_runner.py [函数:test_case] [line:36] INFO -- 用例ID:warehouse_area_001 模块:仓库 场景:新增成功 标题:创建仓库_创建仓库成功
+2025-12-08 21:16:51 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+2025-12-08 21:16:55 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+2025-12-08 21:16:55 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第3步: 点击新增仓库按钮 - 元素(xpath,//span[.='新增仓库']) - 数据(None) -索引(None)
+2025-12-08 21:16:56 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第4步: 输入仓库编号 - 元素(xpath,//input[@placeholder='请输入编号']) - 数据(TEST-WH7) -索引(None)
+2025-12-08 21:16:56 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第5步: 输入仓库名称 - 元素(xpath,//input[@placeholder='请输入名称']) - 数据(TEST-仓库7) -索引(None)
+2025-12-08 21:16:56 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第6步: 输入仓库备注 - 元素(xpath,//input[@placeholder='请输入备注']) - 数据(仓库备注7) -索引(None)
+2025-12-08 21:16:57 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第7步: 点击确定按钮 - 元素(xpath,//span[.='确 定']) - 数据(None) -索引(1)
+2025-12-08 21:16:57 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第debug步: 调试, 小概率断言为空串 - 元素(None,None) - 数据(1) -索引(None)
+2025-12-08 21:16:58 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第8步: 断言div弹出框文本为新增成功 - 元素(xpath,//div[@role='alert']) - 数据(新增成功) -索引(None)
+2025-12-08 21:16:58 assert_keywords.py [函数:assert_text] [line:51] INFO -- ✅当前text: 新增成功 包含 预期text: 新增成功
+2025-12-08 21:16:58 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第9步: 截图 - 元素(None,None) - 数据(None) -索引(None)
+2025-12-08 21:17:02 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
+2025-12-08 21:17:02 test_runner.py [函数:test_case] [line:36] INFO -- 用例ID:warehouse_area_002 模块:仓库 场景:查询成功 标题:查询仓库_查询仓库,模糊查询是不,精确查询成功
+2025-12-08 21:17:02 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+2025-12-08 21:17:05 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+2025-12-08 21:17:05 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第3步: 输入仓库模糊查询条件 - 元素(xpath,//input[@placeholder='请输入仓库编号/名称']) - 数据(TEST) -索引(None)
+2025-12-08 21:17:06 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第4步: 输入回车 - 元素(xpath,//input[@placeholder='请输入仓库编号/名称']) - 数据(None) -索引(None)
+2025-12-08 21:17:06 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第5步: 断言搜不到仓库 - 元素(xpath,//p[.='暂无仓库']) - 数据(暂无仓库) -索引(None)
+2025-12-08 21:17:06 assert_keywords.py [函数:assert_text] [line:51] INFO -- ✅当前text: 暂无仓库 包含 预期text: 暂无仓库
+2025-12-08 21:17:06 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第6步: 清空查询条件 - 元素(xpath,//input[@placeholder='请输入仓库编号/名称']) - 数据(None) -索引(None)
+2025-12-08 21:17:06 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第7步: 输入精确仓库编号 - 元素(xpath,//input[@placeholder='请输入仓库编号/名称']) - 数据(TEST-WH-001) -索引(None)
+2025-12-08 21:17:06 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第8步: 输入回车 - 元素(xpath,//input[@placeholder='请输入仓库编号/名称']) - 数据(None) -索引(None)
+2025-12-08 21:17:06 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第9步: 断言元素存在 - 元素(xpath,//div[.='TEST-仓库-001']) - 数据(None) -索引(None)
+2025-12-08 21:17:16 keywords.py [函数:find] [line:42] ERROR -- ❌元素定位失败，元素信息为：('xpath', "//div[.='TEST-仓库-001']")
+2025-12-08 21:17:25 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
+2025-12-08 21:17:25 test_runner.py [函数:test_case] [line:36] INFO -- 用例ID:warehouse_area_002 模块:仓库 场景:查询成功 标题:查询仓库_查询仓库,模糊查询是不,精确查询成功
+2025-12-08 21:17:25 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+2025-12-08 21:17:29 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+2025-12-08 21:17:30 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第3步: 输入仓库模糊查询条件 - 元素(xpath,//input[@placeholder='请输入仓库编号/名称']) - 数据(TEST) -索引(None)
+2025-12-08 21:17:30 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第4步: 输入回车 - 元素(xpath,//input[@placeholder='请输入仓库编号/名称']) - 数据(None) -索引(None)
+2025-12-08 21:17:31 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第5步: 断言搜不到仓库 - 元素(xpath,//p[.='暂无仓库']) - 数据(暂无仓库) -索引(None)
+2025-12-08 21:17:31 assert_keywords.py [函数:assert_text] [line:51] INFO -- ✅当前text: 暂无仓库 包含 预期text: 暂无仓库
+2025-12-08 21:17:31 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第6步: 清空查询条件 - 元素(xpath,//input[@placeholder='请输入仓库编号/名称']) - 数据(None) -索引(None)
+2025-12-08 21:17:31 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第7步: 输入精确仓库编号 - 元素(xpath,//input[@placeholder='请输入仓库编号/名称']) - 数据(TEST-WH-001) -索引(None)
+2025-12-08 21:17:31 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第8步: 输入回车 - 元素(xpath,//input[@placeholder='请输入仓库编号/名称']) - 数据(None) -索引(None)
+2025-12-08 21:17:32 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第9步: 断言元素存在 - 元素(xpath,//div[.='TEST-仓库-001']) - 数据(None) -索引(None)
+2025-12-08 21:17:42 keywords.py [函数:find] [line:42] ERROR -- ❌元素定位失败，元素信息为：('xpath', "//div[.='TEST-仓库-001']")
+2025-12-08 21:17:47 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
+2025-12-08 21:17:47 test_runner.py [函数:test_case] [line:36] INFO -- 用例ID:warehouse_area_003 模块:仓库 场景:修改成功 标题:修改仓库_修改仓库成功
+2025-12-08 21:17:47 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+2025-12-08 21:17:50 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+2025-12-08 21:17:51 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第3步: 选中002仓库 - 元素(xpath,//div[.='TEST-仓库-002']) - 数据(None) -索引(None)
+2025-12-08 21:18:01 keywords.py [函数:find] [line:42] ERROR -- ❌元素定位失败，元素信息为：('xpath', "//div[.='TEST-仓库-002']")
+2025-12-08 21:18:09 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
+2025-12-08 21:18:09 test_runner.py [函数:test_case] [line:36] INFO -- 用例ID:warehouse_area_003 模块:仓库 场景:修改成功 标题:修改仓库_修改仓库成功
+2025-12-08 21:18:09 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+2025-12-08 21:18:12 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+2025-12-08 21:18:13 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第3步: 选中002仓库 - 元素(xpath,//div[.='TEST-仓库-002']) - 数据(None) -索引(None)
+2025-12-08 21:18:23 keywords.py [函数:find] [line:42] ERROR -- ❌元素定位失败，元素信息为：('xpath', "//div[.='TEST-仓库-002']")
+2025-12-08 21:18:28 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
+2025-12-08 21:18:28 test_runner.py [函数:test_case] [line:36] INFO -- 用例ID:warehouse_area_004 模块:仓库 场景:删除成功 标题:删除仓库_不存在关联库区的情况下,删除仓库成功
+2025-12-08 21:18:28 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+2025-12-08 21:18:31 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+2025-12-08 21:18:32 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第3步: 选中006仓库 - 元素(xpath,//div[.='TEST-仓库-006']) - 数据(None) -索引(None)
+2025-12-08 21:18:42 keywords.py [函数:find] [line:42] ERROR -- ❌元素定位失败，元素信息为：('xpath', "//div[.='TEST-仓库-006']")
+2025-12-08 21:18:51 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
+2025-12-08 21:18:51 test_runner.py [函数:test_case] [line:36] INFO -- 用例ID:warehouse_area_004 模块:仓库 场景:删除成功 标题:删除仓库_不存在关联库区的情况下,删除仓库成功
+2025-12-08 21:18:51 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+2025-12-08 21:18:54 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+2025-12-08 21:18:54 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第3步: 选中006仓库 - 元素(xpath,//div[.='TEST-仓库-006']) - 数据(None) -索引(None)
+2025-12-08 21:19:05 keywords.py [函数:find] [line:42] ERROR -- ❌元素定位失败，元素信息为：('xpath', "//div[.='TEST-仓库-006']")
+2025-12-08 21:19:09 driver_utils.py [函数:get_chrome_driver] [line:42] INFO -- 启动chrome浏览器成功
+2025-12-08 21:19:09 test_runner.py [函数:test_case] [line:36] INFO -- 用例ID:warehouse_area_005 模块:库区 场景:新增成功 标题:创建库区_创建库区成功
+2025-12-08 21:19:09 keywords_utils.py [函数:wrapper] [line:28] INFO -- 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)

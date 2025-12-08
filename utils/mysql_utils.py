@@ -58,9 +58,10 @@ def execute_sql_file(file_path, procedure_name):
 
     conn.close()
 
-
+#直接运行这个文件时，先清理测试数据，再初始化数据，方便调试测试用例的执行
 if __name__ == '__main__':
+    # 销毁测试数据
+    execute_sql_file("../config/ destroy.sql", "DESTROY")
     execute_sql_file("../config/init_warehouse_area.sql", "INIT_WAREHOUSE_AREA")
     execute_sql_file("../config/init_item_type.sql", "INIT_ITEM_TYPE")
-    # 销毁测试数据
-    # execute_sql_file("../config/ destroy.sql", "DESTROY")
+

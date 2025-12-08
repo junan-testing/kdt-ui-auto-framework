@@ -10,7 +10,7 @@ import os
 
 # 测试用例文件配置
 BASE_FILE_PATH = os.path.dirname(os.path.dirname(__file__))  # 获取项目根目录地址
-FILE_PATH = BASE_FILE_PATH + "/data/test_vms.xlsx"  # 设置绝对路径
+FILE_PATH = BASE_FILE_PATH + "/data/wms_UI自动化用例.xlsx"  # 设置绝对路径
 
 # driver相关配置项
 # 浏览器类型: chrome/edge
@@ -29,3 +29,6 @@ DB_PORT = 3306
 DB_NAME = "wms"
 DB_USER = "root"
 DB_PASSWORD = "123456"
+
+# 多进程开关;调试执行时，最好不要开
+MULTI_PROCESS = True

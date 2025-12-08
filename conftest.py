@@ -18,7 +18,8 @@ from utils.mysql_utils import execute_sql_file
 # @pytest.fixture(scope="session")
 # def data_init_and_destroy():
 #     """
-#         初始化数据和销毁;为了方便后面调试测试用例, 需要先保留数据排查问题, 可以先注释掉这部分代码
+#         初始化数据和销毁;为了方便后面调试测试用例, 需要先保留数据排查问题, 可以先注释掉这部分代码;
+#         多进程时，由于没有使用线程锁，使用session级别时，会出现频繁报错问题，建议多进程时，注释这一个函数，然后在run文件中引用数据初始化方法
 #     """
 #     # 数据初始化
 #     execute_sql_file("./config/init_warehouse_area.sql", "INIT_WAREHOUSE_AREA")
