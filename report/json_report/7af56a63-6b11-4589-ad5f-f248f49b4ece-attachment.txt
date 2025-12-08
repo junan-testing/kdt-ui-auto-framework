@@ -1,0 +1,13 @@
+INFO     root:driver_utils.py:42 启动chrome浏览器成功
+INFO     root:test_runner.py:36 用例ID:warehouse_area_001 模块:仓库 场景:新增成功 标题:创建仓库_创建仓库成功
+INFO     root:keywords_utils.py:28 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+INFO     root:keywords_utils.py:28 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+INFO     root:keywords_utils.py:28 第3步: 点击新增仓库按钮 - 元素(xpath,//span[.='新增仓库']) - 数据(None) -索引(None)
+INFO     root:keywords_utils.py:28 第4步: 输入仓库编号 - 元素(xpath,//input[@placeholder='请输入编号']) - 数据(TEST-WH7) -索引(None)
+INFO     root:keywords_utils.py:28 第5步: 输入仓库名称 - 元素(xpath,//input[@placeholder='请输入名称']) - 数据(TEST-仓库7) -索引(None)
+INFO     root:keywords_utils.py:28 第6步: 输入仓库备注 - 元素(xpath,//input[@placeholder='请输入备注']) - 数据(仓库备注7) -索引(None)
+INFO     root:keywords_utils.py:28 第7步: 点击确定按钮 - 元素(xpath,//span[.='确 定']) - 数据(None) -索引(1)
+INFO     root:keywords_utils.py:28 第debug步: 调试, 小概率断言为空串 - 元素(None,None) - 数据(1) -索引(None)
+INFO     root:keywords_utils.py:28 第8步: 断言div弹出框文本为新增成功 - 元素(xpath,//div[@role='alert']) - 数据(新增成功) -索引(None)
+INFO     root:assert_keywords.py:51 ✅当前text: 新增成功 包含 预期text: 新增成功
+INFO     root:keywords_utils.py:28 第9步: 截图 - 元素(None,None) - 数据(None) -索引(None)

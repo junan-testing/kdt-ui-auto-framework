@@ -1,0 +1,12 @@
+INFO     root:driver_utils.py:42 启动chrome浏览器成功
+INFO     root:test_runner.py:36 用例ID:warehouse_area_003 模块:仓库 场景:修改成功 标题:修改仓库_修改仓库成功
+INFO     root:keywords_utils.py:28 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+INFO     root:keywords_utils.py:28 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+INFO     root:keywords_utils.py:28 第3步: 选中002仓库 - 元素(xpath,//div[.='TEST-仓库-002']) - 数据(None) -索引(None)
+ERROR    root:keywords.py:42 ❌元素定位失败，元素信息为：('xpath', "//div[.='TEST-仓库-002']")
+INFO     root:driver_utils.py:42 启动chrome浏览器成功
+INFO     root:test_runner.py:36 用例ID:warehouse_area_003 模块:仓库 场景:修改成功 标题:修改仓库_修改仓库成功
+INFO     root:keywords_utils.py:28 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+INFO     root:keywords_utils.py:28 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+INFO     root:keywords_utils.py:28 第3步: 选中002仓库 - 元素(xpath,//div[.='TEST-仓库-002']) - 数据(None) -索引(None)
+ERROR    root:keywords.py:42 ❌元素定位失败，元素信息为：('xpath', "//div[.='TEST-仓库-002']")

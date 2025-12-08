@@ -1,0 +1,6 @@
+INFO     root:driver_utils.py:42 启动chrome浏览器成功
+INFO     root:test_runner.py:36 用例ID:warehouse_area_004 模块:仓库 场景:删除成功 标题:删除仓库_不存在关联库区的情况下,删除仓库成功
+INFO     root:keywords_utils.py:28 第1步: 使用admin登录wms系统 - 元素(None,None) - 数据({'username': 'admin', 'password': '123456', 'code': '2'}) -索引(None)
+INFO     root:keywords_utils.py:28 第2步: 点击仓库/库区菜单 - 元素(xpath,//span[.='仓库/库区']) - 数据(None) -索引(None)
+INFO     root:keywords_utils.py:28 第3步: 选中006仓库 - 元素(xpath,//div[.='TEST-仓库-006']) - 数据(None) -索引(None)
+ERROR    root:keywords.py:42 ❌元素定位失败，元素信息为：('xpath', "//div[.='TEST-仓库-006']")
