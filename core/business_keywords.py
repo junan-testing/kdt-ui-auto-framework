@@ -35,7 +35,7 @@ class BusinessKeywords(Keywords):
         封装登录操作
         step["data"]里面传数据，数据要写成{"username":"xx","password":"xxx","code":""}的格式
         """
-        self.driver.get("http://192.168.11.130")
+        self.driver.get("http://your-wms-host")
         # 数据处理，将字符串转换为键值对
         login_data = eval(step["data"])
 

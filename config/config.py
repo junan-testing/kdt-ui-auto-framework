@@ -22,11 +22,11 @@ EDGE_DRIVER_PATH =  "./driver/msedgedriver.exe"
 HEADLESS = False
 
 # mysql配置
-DB_HOST = "192.168.10.130"
+DB_HOST = "127.0.0.1"
 DB_PORT = 3306
 DB_NAME = "wms"
 DB_USER = "root"
-DB_PASSWORD = "123456"
+DB_PASSWORD = "change-me"
 
 # 多进程开关;调试执行时，最好不要开
 MULTI_PROCESS = True

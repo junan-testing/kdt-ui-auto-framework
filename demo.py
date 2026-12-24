@@ -15,9 +15,9 @@ from utils.driver_utils import get_driver
 
 driver = get_driver()
 # 登录
-driver.get("http://192.168.11.130")
+driver.get("http://your-wms-host")
 driver.find_element("xpath", "//input[@placeholder='账号']").send_keys("admin")
-driver.find_element("xpath", "//input[@placeholder='密码']").send_keys("123456")
+driver.find_element("xpath", "//input[@placeholder='密码']").send_keys("change-me")
 driver.find_element("xpath", "//input[@placeholder='验证码']").send_keys("2")
 driver.find_element("xpath", "//span[.='登 录']").click()
 
