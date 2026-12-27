@@ -50,7 +50,7 @@ driver.find_elements("xpath", "//span[contains(., '确定')]")[2].click()
 # 文件上传
 time.sleep(2)
 # #方法1，找到隐藏的真正的文件上传标签，并完成操作;注意上传文件只能是绝对路径
-# driver.find_element("xpath", "//input[@type='file']").send_keys("D:/22354/Desktop/1.jpeg") #上传成功后，发现图片无法正常加载；分析是图片需要网络才能上传成功
+# driver.find_element("xpath", "//input[@type='file']").send_keys("./file/1.jpeg") #上传成功后，发现图片无法正常加载；分析是图片需要网络才能上传成功
 # time.sleep(5) #加一个静态等待，等待上传完成
 
 # 方法2:找到上传按钮， 使用pyautogui完成上传
@@ -59,7 +59,7 @@ import pyautogui
 
 time.sleep(2)
 pyautogui.hotkey("alt", "d")  # 选中地址栏
-pyautogui.typewrite("D:/22354/desktop/")  # 输入文件路径
+pyautogui.typewrite("./file/")  # 输入文件路径
 # 为什么要回车两次？ 因为上传文件时，第一次回车会自动选择输入框，再次回车才会对输入框内容进行跳转或选中
 pyautogui.press("enter")  # 回车进入目录
 pyautogui.press("enter")  # 回车进入目录
