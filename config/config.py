@@ -24,9 +24,9 @@ HEADLESS = False
 # mysql配置
 DB_HOST = "127.0.0.1"
 DB_PORT = 3306
-DB_NAME = "wms"
-DB_USER = "root"
-DB_PASSWORD = "change-me"
+DB_NAME = "example_db"
+DB_USER = "your-db-user"
+DB_PASSWORD = "your-db-password"
 
 # 多进程开关;调试执行时，最好不要开
 MULTI_PROCESS = True
